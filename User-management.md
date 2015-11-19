@@ -10,4 +10,13 @@
     + GetUsers - Can filter results based on 
       + Groups membership
       + Signed up for event.
-+ Base functionality such as create, read, update and delete. 
+  * Interface for User:
+        + firstname: string
+        + lastname: string
+        + nickname: string
+        + shortname: string
+        + passstring: string
+        + address: address
+        + mail: string
+        + phone: string
+        + public id
