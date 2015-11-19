@@ -19,4 +19,4 @@
         + address: address
         + mail: string
         + phone: string
-        + public id
+        + publicId: string
