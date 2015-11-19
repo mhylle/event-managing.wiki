@@ -4,7 +4,7 @@ The Eventastic system is an event managing system. The idea is to enable people 
 
 Features:
 
-* User management:
+* User management:[Usermanagement](User-management)
  * Basic CRUD functionality
  * Membership of a society/club
  * Difference of payment depending on membership of a society/club
