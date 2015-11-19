@@ -7,7 +7,7 @@
     + DeleteUser
     + DisableUser
     + GetUser
-    + GetUsers - Can ilter results based on 
+    + GetUsers - Can filter results based on 
       + Groups membership
       + Signed up for event.
 + Base functionality such as create, read, update and delete. 
