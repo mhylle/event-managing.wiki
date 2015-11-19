@@ -1,3 +1,14 @@
-User management design 
+#User management design
 
-Base functionality such as create,read,  update and delete. 
++ Exposes interface for user design.
+++ Interface for user service:
++++ CreateUser
++++ UpdateUser
++++ DeleteUser
++++ DisableUser
++++ GetUser
++++ GetUsers
+++++ Filter result based on 
+++++ Groups membership
+++++ Signed up for event.
++ Base functionality such as create, read, update and delete. 
