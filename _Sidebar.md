@@ -1,4 +1,4 @@
-* User Management
-* Security Management
-* Event Management
-* Activity Management
+* [Usermanagement](User-management)
+* [Securitymanagement](Security-management)
+* [Eventmanagement](Event-management)
+* [Activitymanagement](Activity-management)
