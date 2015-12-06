@@ -26,4 +26,6 @@ Features:
  * Send mail to users attending an event.
  * Send mail to users not attending an event.
  * Adding events to a users calendar.
- * Customize questions for an event (are you a vegetarian, how many children, etc.).
+ * Customized questions for an event (are you a vegetarian, how many children, etc.).
+
+The system is based on the MEAN (MongoDb, Express, AngularJS, NodeJS) stack.
