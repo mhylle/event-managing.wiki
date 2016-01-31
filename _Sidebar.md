@@ -4,4 +4,4 @@
   * [Securitymanagement](Security-management)
   * [Eventmanagement](Event-management)
     * [Activitymanagement](Activity-management)
-    * [Financials](Financials)
+    * [Finansials](Finansials)
