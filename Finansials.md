@@ -1,4 +1,4 @@
-Several finansial options are available for an event. 
+Several financial options are available for an event. 
 
 An event can be
 * Free
