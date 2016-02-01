@@ -11,7 +11,7 @@ An event is the base of the system. An event contains basic information such as
 
 * Last time to sign out 
 
-* Price, can also be an accumulation of activity prices
+* Price, can also be an accumulation of activity prices. For more on the financials please see under financials. 
 
 * Description 
 
