@@ -1,21 +1,21 @@
 An event is the base of the system. An event contains basic information such as 
-*Name 
+* Name 
 
-*Location 
+* Location 
 
-*Start time and date 
+* Start time and date 
 
-*End time and date
+* End time and date
 
-*Sign up start /end
+* Sign up start /end
 
-*Last time to sign out 
+* Last time to sign out 
 
-*Price, can also be an accumulation of activity prices
+* Price, can also be an accumulation of activity prices
 
-*Description 
+* Description 
 
-*Logo. 
+* Logo. 
 
 Also an event can have activities spread out over both time and location. 
 
