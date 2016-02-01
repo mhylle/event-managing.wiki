@@ -10,7 +10,7 @@ Features:
  * Difference of payment depending on membership of a society/club
  * Active/Inactive state
  * Users can be part of different groups
-* Event management:
+* Event management:[Eventmanagement](Event-management)
  * There are 2 types of an event. Events that user sign up for and events that are by invitation.
  * Set a maximum amount of attendees for an event.
  * Queue system for when an event has reached the maximum attendees.
