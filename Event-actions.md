@@ -1,9 +1,11 @@
-* create
-* update
+* create (admin)
+* update (admin)
 * view
-* disable
-* delete (special admin rights)
-* clone
+* disable (admin)
+* delete (special admin)
+* clone (admin)
 * signup 
 * signoff 
 * cancel 
+* addactivity (admin)
+* removeactivity (admin)
