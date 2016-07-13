@@ -5,4 +5,4 @@
   * [Eventmanagement](Event-management)
     * [Activitymanagement](Activity-management)
     * [Financials](Financials)
-*[Ideas](Ideas)
+* [Ideas](Ideas)
